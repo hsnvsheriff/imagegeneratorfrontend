@@ -1,4 +1,4 @@
-const backendUrl = "https://nova-image-generator.onrender.com";
+const backendUrl = "https://image-generator-backend-iyic.onrender.com";
 let currentImage = null;
 
 // Generate image
