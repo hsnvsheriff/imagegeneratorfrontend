@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nova Image Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Nova Image Studio</h1>
+
+    <div class="prompt-area glass">
+      <input id="prompt" placeholder="Type your imagination..." />
+      <button id="generate">Generate</button>
+    </div>
+
+    <div id="image-area" class="image-area"></div>
+
+    <div id="actions" class="actions" style="display:none;">
+      <button id="save-btn">💾 Save</button>
+    </div>
+
+    <h2>Saved Gallery</h2>
+    <div id="gallery" class="gallery"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
